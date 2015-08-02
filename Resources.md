@@ -1,9 +1,9 @@
 Starting with **Ecosystem Network Analysis** can be challenging.  While software tools like **enaR** are designed to make applying the analyses simple, the challenge of interpreting the results remains.  Here are some suggested readings to help new users get started.
 
 ##Background Reading
-* Borrett, S.R. and M. Lau. 2014. [enaR: An R package for Ecological Network Analysis](http://onlinelibrary.wiley.com/doi/10.1111/2041-210X.12282/abstract). Methods in Ecology and Evolution, 5: 1206-1213. DOI: 10.1111/2041-210X.12282
+* Borrett, S.R. and M. Lau. 2014. [enaR: An R package for Ecological Network Analysis](http://onlinelibrary.wiley.com/doi/10.1111/2041-210X.12282/abstract). Methods in Ecology and Evolution, 5: 1206-1213. 
 
-* Fath, B.D., and Patten, B.C., 1999. [Review of the foundations of network environ analysis.](http://dx.doi.org/10.1007/s100219900067). Ecosystems, 2:167-179. doi:10.1007/s100219900067
+* Fath, B.D., and Patten, B.C., 1999. [Review of the foundations of network environ analysis.](http://dx.doi.org/10.1007/s100219900067). Ecosystems, 2:167-179. 
 
 * Ulanowicz, R.E. 2004. [Quantitative methods for ecological network analysis](http://people.biology.ufl.edu/ulan/pubs/METHODS.PDF). Computational Biology and Chemistry, 28:321-339. 
 
