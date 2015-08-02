@@ -1,3 +1,3 @@
-# Tutorial
+# Tutorials
 
 [[Visualizing your Network]]
