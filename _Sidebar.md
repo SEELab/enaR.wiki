@@ -1,3 +1,4 @@
 # Tutorials
 
-[[Visualizing your Network]]
+* [[Entering your Data]]
+* [[Visualizing your Network]]
