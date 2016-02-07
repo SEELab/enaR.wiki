@@ -6,7 +6,7 @@
 
 * [Manual](https://cran.r-project.org/web/packages/enaR/enaR.pdf)
 
-* [Scholarly Introduction](http://dx.doi.org/10.1111/2041-210X.12282)
+* [Scholarly Introduction](http://dx.doi.org/10.1111/2041-210X.12282) -- Borrett & Lau (2014) enaR: An r package for Ecosystem Network Analysis. Methods in Ecology and Evolution 5: 1206-1213.
 
 * [enaR on CRAN](https://cran.r-project.org/web/packages/enaR/index.html)
 
