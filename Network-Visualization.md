@@ -1,0 +1,3 @@
+Visualizing networks can be a powerful tool for communicating your model and its results.  With this post, I am collecting links to useful tutorials about how to visualize networks in R.  At a latter point, I hope to explicitly show how to use these techniques with data and analyses piped from the enaR workflow.
+
+[Kateto Network Visualization](http://kateto.net/network-visualization)  Code to accompany this tutorial is also on GitHub at [R-Network-Visualization-Workshop](https://github.com/kateto/R-Network-Visualization-Workshop).
