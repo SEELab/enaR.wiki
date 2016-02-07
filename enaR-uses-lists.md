@@ -1,0 +1,3 @@
+The enaR package makes extensive use of the list data structure in R.  The power of batch processing model analyses builds from the idea that you can store multiple models inside a list, and then apply (apply()) one or more of the enaR functions to each element model in the list.  If you are new to the list data structure, here is a link to a brief introduction:
+
+[List | R Tutorial](http://www.r-tutor.com/r-introduction/list)
