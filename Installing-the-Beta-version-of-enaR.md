@@ -8,5 +8,5 @@ Here is an example of how to do this:
 
 `install_github("SEELab/enaR", ref = "beta")`
 
-This will overwrite any existing version of enaR with the version in the current beta version.  To return to the stable version, you can simple re-install the version from CRAN with the `install.packages("enaR")' function.
+This will overwrite any existing version of enaR with the version in the current beta version.  To return to the stable version, you can simple re-install the version from CRAN with the `install.packages("enaR")` function.
 
