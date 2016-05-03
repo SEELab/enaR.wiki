@@ -10,3 +10,11 @@ Here is an example of how to do this:
 
 This will overwrite any existing version of enaR with the version in the current beta version.  To return to the stable version, you can simple re-install the version from CRAN with the `install.packages("enaR")` function.
 
+## Ubuntu
+
+Installing the devtools package on Ubuntu is problematic because of missing code dependencies in the operating system.  We have had success with the install after using the following code at the terminal to add the missing dependencies:
+
+`sudo apt-get install libssl-dev`
+`sudo apt-get install aptitude`
+`sudo apt-get install libcurl4-openssl-dev`
+`sudo apt-get install libxml2-dev`
