@@ -2,8 +2,6 @@ The stable version of enaR is stored as the master branch of this GitHub reposit
 
 Here is an example of how to do this:
 
-`install.package("devtools")
-
-library(devtools)
-
-install_github("SEELab/enaR", ref = "beta")`
+`install.package("devtools")'
+`library(devtools)'
+`install_github("SEELab/enaR", ref = "beta")'
