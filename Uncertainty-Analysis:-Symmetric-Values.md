@@ -1,0 +1,1 @@
+While the simplest way to conduct the enaUncertainty analysis is to assume a constant percent change for all of the flow values, it may be biologically appropriate to specify different uncertainty intervals for each flow value in the model.  The enaUncertainty function can facilitate this 
