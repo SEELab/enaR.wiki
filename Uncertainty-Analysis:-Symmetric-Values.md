@@ -111,6 +111,7 @@ Lets see how the uncertainty in model flows changed the model inputs and total s
        pt.bg=c('darkblue',NA), bty='n')
      rm(opar)
 
+
 Next, lets use the 95% CI to make statisitcal inferences about the hypothesized "dominance of indirect effects" (Higashi and Patten 1991, Salas and Borrett 2010, Borrett et al. 2016), and "network homogenization" (Fath and Patten 1999, Borrett and Salas 2010, Borrett et al. 2016).
 
     # find 95% confidence intervals
@@ -132,7 +133,6 @@ Next, lets use the 95% CI to make statisitcal inferences about the hypothesized 
        code = 3, lwd = 1.5, angle = 90, length = 0.2, col = "black")
 
 These results show indicate that while the ratio of indirect to direct flows is greater than 1 in this model, which indicates a "dominance of indirect effects", the 95% confidence interval includes 1 (and smaller values).  Thus, given our level of uncertainty, we cannot be confident that Indirect/Direct > 1 in the model and cannot be sure that indirect effects are dominant.  However, the 95% CI for the homogenization parameter does not include 1, so we can conclude the network homogenization is occurring in this model.   
-
 
 
 
