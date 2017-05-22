@@ -31,9 +31,9 @@ We then need to provide the information that required for the uncertainty functi
     e.df=data.frame(e.rows, e.vals)
 
     #respirations
-   r.rows=c(1,2,3,4,5)
-   r.vals=c(500.75,818.75,453.5,50.75,777.25)
-   r.df=data.frame(r.rows, r.vals)
+    r.rows=c(1,2,3,4,5)
+    r.vals=c(500.75,818.75,453.5,50.75,777.25)
+    r.df=data.frame(r.rows, r.vals)
 
 Notice that the internal flows uncertainty data frame has three columns: the starting node of the flow, the ending node of the flow, and the positive flow amount, which will serve as the upper limit of the flow in the sampled models, and the difference between this value and and the original will be used to create the lower limit.  Here, the function is assuming that the uncertainty amount provided is larger than the original model.  The _inputs_, _exports_, and _respriations_ uncertainty data frames have two columns: the node effected and the flow amount, which is applied in the same manner as the internal flows.  
 
