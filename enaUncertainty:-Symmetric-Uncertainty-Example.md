@@ -1,3 +1,5 @@
+# Use Uncertainty Analysis to Sample Plausible Models
+
 The simplest way to apply the enaUncertainty function is to assume a single symmetric percent of variation around each network flow (see example).  However, in some cases the user might want to specify differing amounts of flow uncertainty for each model flux.  For example, the user might want to set the flow uncertainty level to match something like the estimated standard deviation of the flow or perhaps the 95% confidence interval.  The key is that in this example we will set a symmetric range of flow values for each flow that the enaUncertainty function will then use to explore/sample the space of plausible models.  
 
 The first step in this example is to set prepare the workspace and then load the data
@@ -43,7 +45,17 @@ We can then call the enaUncertainty function to find a set of plausible models f
     # conduct the uncertainty analysis.
     plausible.sym <- enaUncertainty(x = m, type = "sym", iter = iter,
     F.sym = f.df,  z.sym = z.df, e.sym = e.df, r.sym = r.df)
-    length(plausible.sym)
+    length(plausible.sym)  # should be equal to iter.
 
+Notice that when this code is executed properly, you may still get a warning message from the limSolve package (called from within the enaUncertainty function) that states the following:
+ 
+Warning message:
+In lsei(E = E, F = F, G = G, H = H) : No equalities - setting type = 2
 
+This is ok, and does not indicate a problem with the code's execution. 
+
+We can always check to make sure that the plausible models generated are at steady-state using the following, which we expect to evaluate to zero indicating that all of the models were generated and were balanced.
+
+    iter-length(which(unlist(lapply(plausible.sym, ssCheck))==TRUE)) # number of unbalanced models
   
+# Applying Selected ENA
