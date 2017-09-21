@@ -21,7 +21,36 @@ We can then create a simple plot of the model with the default graphics paramete
     # Plot network data object (uses plot.network)
     plot(m)
 
-This generates 
-![](/Users/borretts/research/enaRguide/docs/vignette/enaR-vignette_files/figure-html/unnamed-chunk-18-1.png)
 
+## Fancy Plot
 
+We can create a fancier plot by exerting more control on the plotting parameters.  Here is an example.
+
+    ## Set colors to use
+    my.col <- c('red','yellow',rgb(204,204,153,maxColorValue=255),'grey22')
+    ## Extract flow information for later use.
+    F <- as.matrix(m,attrname='flow')
+    ## Get indices of positive flows
+    f <- which(F!=0, arr.ind=T)
+    opar <- par(las=1,bg=my.col[4],xpd=TRUE,mai=c(1.02, 0.62, 0.82, 0.42))
+    ## Set the random seed to control plot output
+    set.seed(2)
+    plot(m,
+    ## Scale nodes with storage
+         vertex.cex=log(m%v%'storage'),
+    ## Add node labels
+         label= m%v%'vertex.names',
+         boxed.labels=FALSE,
+         label.cex=0.65,
+    ## Make rounded nodes
+         vertex.sides=45,
+    ## Scale arrows to flow magnitude
+         edge.lwd=log10(abs(F[f])),
+         edge.col=my.col[3],
+         vertex.col=my.col[1],
+         label.col='white',
+         vertex.border = my.col[3],
+         vertex.lty = 1,
+         xlim=c(-4,1),ylim=c(-2,-2))
+    ## Lastly, remove changes to the plotting parameters
+    rm(opar)
