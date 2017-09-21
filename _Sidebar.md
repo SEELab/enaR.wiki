@@ -4,7 +4,7 @@
 
 * [[Entering your Data]]
 * [[Visualizing your Network]]
-* [[Structure Analysis - Simple]]
+* [[Structure Analysis: Simple]]
 * [[Uncertainty Analysis: Simplest Example]]
 * [[Uncertainty Analysis: Symmetric Values]]
 
