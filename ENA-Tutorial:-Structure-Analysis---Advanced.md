@@ -33,7 +33,8 @@ As a first step in our analysis, lets find the size of the network, the number o
 
 This tells us that the Oyster Reef model has 6 nodes and an edge density of 0.33.  On average, there are two edges per node in the network.  
 
-*Distance
+**Distance**
+
 We can use tools from the network package to learn more about the graph. For example we can find the geodesic distance between each of the nodes (ignoring edge weights).  
 
     > # -- DISTANCE ---
