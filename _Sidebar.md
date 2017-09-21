@@ -1,4 +1,4 @@
-# Getting Stated Tutorials
+# Beginning Tutorials
 
 * [[Entering your Data]]
 * [[Visualizing your Network]]
