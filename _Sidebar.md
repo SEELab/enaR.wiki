@@ -2,7 +2,7 @@
 
 * [[Entering your Data]]
 * [[Visualizing your Network]]
-* [[ENA Tutorial: Structure Analysis - Simple]]
+* [[Structure Analysis - Simple]]
 * [[Uncertainty Analysis: Simplest Example]]
 * [[Uncertainty Analysis: Symmetric Values]]
 
