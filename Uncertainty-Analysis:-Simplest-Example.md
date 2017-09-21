@@ -1,6 +1,7 @@
 Here is an example of applying the ENA Uncertainty analysis using the simplest method -- a constant percent error around each flow value:
 
 Prepare the workspace
+
     library(enaR)
     library(limSolve)
     rm(list = ls())
