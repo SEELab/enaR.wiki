@@ -11,5 +11,5 @@
 
 # Advanced Tutorials
 
-* [[ENA Tutorial: Structure Analysis - Advanced]]
+* [[Structure Analysis: Advanced]]
 * [Contributing](https://github.com/SEELab/enaR_development/wiki)
