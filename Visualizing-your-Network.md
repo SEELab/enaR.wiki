@@ -21,6 +21,7 @@ We can then create a simple plot of the model with the default graphics paramete
     # Plot network data object (uses plot.network)
     plot(m)
 
-This generates the following figure.
+This generates 
+![](/Users/borretts/research/enaRguide/docs/vignette/enaR-vignette_files/figure-html/unnamed-chunk-18-1.png)
 
 
