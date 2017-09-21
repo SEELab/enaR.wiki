@@ -5,3 +5,10 @@ This tutorial illustrates how to use the enaR package to perform a selected stru
     library(network)
 
 Next we will load and select a model to analyze 
+
+    # load data
+    data(enaModels)        # load library of Ecosystem Networks
+    names(enaModels)       # view model names
+    NET <- enaModels[[9]]  # select the oyster model and save it as NET
+
+
