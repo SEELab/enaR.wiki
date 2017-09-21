@@ -1,9 +1,9 @@
 The _enaR_ library can be used to perform the Flow Analysis of Ecological Network Analysis.  This includes finding the node throughflows, calculating the Input and Output analyses, and determining a set of whole-network metrics.  
 
 ### Prepare the workspace
-    > rm(list = ls())
-    > library(enaR)
-    > library(network)
+    rm(list = ls())
+    library(enaR)
+    library(network)
 
 ### Load the data 
 
