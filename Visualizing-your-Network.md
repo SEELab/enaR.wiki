@@ -13,6 +13,8 @@ Then we can load the library of models and select one to use for this illustrati
     names(enaModels)       # view model names
     m <- enaModels[[9]]    # select the oyster model
 
+## Simple Plot
+
 We can then create a simple plot of the model with the default graphics parameters as
 
     # Set the random seed to control plot output
