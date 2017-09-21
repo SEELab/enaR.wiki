@@ -11,4 +11,19 @@ Next we will load and select a model to analyze
     names(enaModels)       # view model names
     NET <- enaModels[[9]]  # select the oyster model and save it as NET
 
+This gives us a model to analyze.  If you have your own model to analyze, you can use it instead.
+
+As a first step in our analysis, lets find the size of the network, the number of edges, its conductance or network density, and a metric called link density.
+
+    # --- NETWORK DESCRIPTIVE STATISTICS ---
+    # example analyses
+    n = network.size(NET)       # number of nodes
+    L = network.edgecount(NET)  # number of edges (links)
+    C = L/n^2                      # connectance
+    LD = L/n                       # link density (average links per node)
+
+    > ns = c("n"=n, "L"=L, "C"=C, "LD"=LD)            # create a summary vector of the network statistics
+    > show(ns)
+             n          L          C         LD 
+     6.0000000 12.0000000  0.3333333  2.0000000 
 
