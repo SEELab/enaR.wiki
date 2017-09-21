@@ -89,5 +89,37 @@ We can also find the unweighted node degree (positional importance).  As this is
     > degree(NET, cmode = "freeman")  # total
     [1] 2 3 4 5 3 7
 
+** Using _enaStructure()_ **
+
+The _enaR_ package includes a function that extracts the adjacency matrix and calculates a number of network statistics. 
+
+    > s <- enaStructure(NET)
+    > attributes(s)
+    $names    
+    [1] "A"  "ns"
+    > show(s$A)
+                       Filter Feeders Microbiota Meiofauna Deposit Feeders
+    Filter Feeders                  0          0         0               0
+    Microbiota                      0          0         1               1
+    Meiofauna                       0          0         0               1
+    Deposit Feeders                 0          0         0               0
+    Predators                       0          0         0               0
+    Deposited Detritus              0          1         1               1
+                       Predators Deposited Detritus
+    Filter Feeders             1                  1
+    Microbiota                 0                  0
+    Meiofauna                  0                  1
+    Deposit Feeders            1                  1
+    Predators                  0                  1
+    Deposited Detritus         0                  0
+    > show(s$ns)
+         n  L         C LD      ppr    lam1A mlam1A      rho         R        d
+    [1,] 6 12 0.3333333  2 2.147899 2.147899      1 2.147899 0.4655712 0.147899
+         no.scc no.scc.big      pscc
+    [1,]      2          1 0.8333333
+
+
+
+
 
   
