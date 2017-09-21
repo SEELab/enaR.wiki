@@ -7,3 +7,6 @@ _enaR_ is a software suite to apply Ecological Network Analyses to models that t
 * boundary losses from node i.  This can be summarized as a single vector, but in some cases it is necessary to distinguish between two types of boundary losses:
  * respirations losses refer to low quality losses that cannot be used to do further work.  
  * export losses refer to lost energy or material that can be used to do further work in other systems.   
+* Storage (aka Biomass)
+* Living
+* Node Names
