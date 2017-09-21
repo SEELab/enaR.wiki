@@ -31,25 +31,25 @@ This tells us that the Cone Spring model has 6 nodes and an edge density of 0.33
 
 We can use tools from the network package to learn more about the graph. For example we can find the geodesic distance between each of the nodes (ignoring edge weights).  
 
-> # -- DISTANCE ---
-> geodist(NET)       # returns counts of geodesics and length of geodesics
-$counts
-     [,1] [,2] [,3] [,4] [,5] [,6]
-[1,]    1    1    1    1    1    1
-[2,]    0    1    1    1    1    2
-[3,]    0    1    1    1    1    1
-[4,]    0    1    1    1    1    1
-[5,]    0    1    1    1    1    1
-[6,]    0    1    1    1    1    1
+    > # -- DISTANCE ---
+    > geodist(NET)       # returns counts of geodesics and length of geodesics
+    $counts
+         [,1] [,2] [,3] [,4] [,5] [,6]
+    [1,]    1    1    1    1    1    1
+    [2,]    0    1    1    1    1    2
+    [3,]    0    1    1    1    1    1
+    [4,]    0    1    1    1    1    1
+    [5,]    0    1    1    1    1    1
+    [6,]    0    1    1    1    1    1
 
-$gdist
-     [,1] [,2] [,3] [,4] [,5] [,6]
-[1,]    0    2    2    2    1    1
-[2,]  Inf    0    1    1    2    2
-[3,]  Inf    2    0    1    2    1
-[4,]  Inf    2    2    0    1    1
-[5,]  Inf    2    2    2    0    1
-[6,]  Inf    1    1    1    2    0
+    $gdist
+         [,1] [,2] [,3] [,4] [,5] [,6]
+    [1,]    0    2    2    2    1    1
+    [2,]  Inf    0    1    1    2    2
+    [3,]  Inf    2    0    1    2    1
+    [4,]  Inf    2    2    0    1    1
+    [5,]  Inf    2    2    2    0    1
+    [6,]  Inf    1    1    1    2    0
 
 
 
