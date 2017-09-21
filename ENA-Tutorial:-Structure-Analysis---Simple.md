@@ -15,14 +15,14 @@ Then we can load the library of models and select one to use for this illustrati
 
 Next, we apply the structural network analysis.
 
-    > s <- enaStructure(NET)
-    > attributes(s)
+    s <- enaStructure(NET)
+    attributes(s)
     $names
     [1] "A"  "ns"
 
 The s data object contains two objects: the adjacency matrix A and a vector of network statistics called ns.
 
-    > show(s$A)
+    show(s$A)
                        Filter Feeders Microbiota Meiofauna Deposit Feeders
     Filter Feeders                  0          0         0               0
     Microbiota                      0          0         1               1
@@ -38,7 +38,7 @@ The s data object contains two objects: the adjacency matrix A and a vector of n
     Predators                  0                  1
     Deposited Detritus         0                  0
 
-    > show(s$ns)
+    show(s$ns)
          n  L         C LD      ppr    lam1A mlam1A      rho         R        d
     [1,] 6 12 0.3333333  2 2.147899 2.147899      1 2.147899 0.4655712 0.147899
          no.scc no.scc.big      pscc
