@@ -104,7 +104,7 @@ The Mixed Trophic Impacts analysis of Ulanowicz and Puccia (1990) is executed wi
     [1] "G"               "FP"              "Q"               "M"              
     [5] "Relations.Table"
 
-Like with the Utility analysis, we can ascertain the net impacts from the M matrix.  Note that I have rounded the values to 3 decimal places for brevity.
+Like with the Utility analysis, we can ascertain the mixed impacts (integral) from the M matrix.  Note that I have rounded the values to 3 decimal places for brevity.
 
     > round(mti$M,3)
                        Filter Feeders Microbiota Meiofauna Deposit Feeders Predators Deposited Detritus 
