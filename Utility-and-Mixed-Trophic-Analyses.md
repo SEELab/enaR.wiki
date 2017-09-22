@@ -115,6 +115,30 @@ Like with the Utility analysis, we can ascertain the net impacts from the M matr
     Predators                  -0.030      0.020    -0.004          -0.076    -0.042             -0.020
     Deposited Detritus         -0.003      0.218     0.613           0.449     0.110             -0.251
 
+Again, the key results are summarized in the _Relations.Table_
 
+    > mti$Relations.Table
+                     From                 To Net (direct) Mixed (integral) changed
+    1      Filter Feeders     Filter Feeders        (0,0)            (-,-)       *
+    2      Filter Feeders         Microbiota        (0,0)            (-,+)       *
+    3      Filter Feeders          Meiofauna        (0,0)            (-,+)       *
+    4      Filter Feeders    Deposit Feeders        (0,0)            (-,+)       *
+    5      Filter Feeders          Predators        (-,+)            (-,+)       -
+    6      Filter Feeders Deposited Detritus        (0,+)            (-,+)       *
+    7          Microbiota         Microbiota        (0,0)            (-,-)       *
+    8          Microbiota          Meiofauna        (-,+)            (-,-)       *
+    9          Microbiota    Deposit Feeders        (-,+)            (-,+)       -
+    10         Microbiota          Predators        (0,0)            (+,+)       *
+    11         Microbiota Deposited Detritus        (+,-)            (+,-)       -
+    12          Meiofauna          Meiofauna        (0,0)            (-,-)       *
+    13          Meiofauna    Deposit Feeders        (-,+)            (-,+)       -
+    14          Meiofauna          Predators        (0,0)            (-,+)       *
+    15          Meiofauna Deposited Detritus        (+,-)            (+,-)       -
+    16    Deposit Feeders    Deposit Feeders        (0,0)            (-,-)       *
+    17    Deposit Feeders          Predators        (-,+)            (-,+)       -
+    18    Deposit Feeders Deposited Detritus        (+,+)            (+,+)       -
+    19          Predators          Predators        (0,0)            (-,-)       *
+    20          Predators Deposited Detritus        (0,+)            (+,-)       *
+    21 Deposited Detritus Deposited Detritus        (0,0)            (-,-)       *
 
 
