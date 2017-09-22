@@ -47,20 +47,14 @@ We can examine the througflow scaled integral utility matrix
 The related sign matrix is
 
     > show(u$SY)  # the sign matrix assoicated with U
-                       Filter Feeders Microbiota Meiofauna Deposit Feeders
-    Filter Feeders     "+"            "+"        "+"       "+"            
-    Microbiota         "+"            "+"        "+"       "+"            
-    Meiofauna          "+"            "-"        "+"       "+"            
-    Deposit Feeders    "-"            "-"        "-"       "+"            
-    Predators          "-"            "+"        "+"       "-"            
-    Deposited Detritus "-"            "+"        "+"       "+"            
-                       Predators Deposited Detritus
-    Filter Feeders     "+"       "+"               
-    Microbiota         "+"       "-"               
-    Meiofauna          "+"       "-"               
-    Deposit Feeders    "+"       "+"               
-    Predators          "+"       "-"               
-    Deposited Detritus "-"       "+"               
+                       Filter Feeders Microbiota Meiofauna Deposit Feeders  Predators Deposited Detritus
+    Filter Feeders     "+"            "+"        "+"       "+"              "+"       "+" 
+    Microbiota         "+"            "+"        "+"       "+"              "+"       "-" 
+    Meiofauna          "+"            "-"        "+"       "+"              "+"       "-"   
+    Deposit Feeders    "-"            "-"        "-"       "+"              "+"       "+"    
+    Predators          "-"            "+"        "+"       "-"              "+"       "-"      
+    Deposited Detritus "-"            "+"        "+"       "+"              "-"       "+" 
+             
 
 These elements are essentially intermediate results.  The "Relations.Table" summarizes the key results
 
@@ -89,14 +83,38 @@ These elements are essentially intermediate results.  The "Relations.Table" summ
     20          Predators Deposited Detritus  (+,-)    (-,-)       *
     21 Deposited Detritus Deposited Detritus  (0,0)    (+,+)       *
     
+This table summarizes the pairwise relationship between each of the pairwise interactions in the network when considering just the direct interactions and the integral interactions, which consider all of the indirect interactions as well.  Often these indirect interactions have the power to transform a relationship that it is different than it first appears.   
+
 Several whole network metrics are derived from this information.
 
     > u$ns
                  lam1D relation.change.F synergism.F mutualism.F
     r.change 0.8991676              61.9    4.915298    2.272727
     
-The synergism.F parameter is a cost-benefit ratio.  When it is greater than 1, it indicates that there is more integral positive utility in the system than negative utility.  The mutualism parameter is a similar ratio.  When it is greater than 1 in indicates that there are more integral positive relationships in the network than negative ones.      
+The synergism.F parameter is a cost-benefit ratio.  When it is greater than 1, it indicates that there is more integral positive utility in the system than negative utility.  The mutualism parameter is a similar ratio.  When it is greater than 1 in indicates that there are more integral positive relationships in the network than negative ones.  The stars in the right hand column indicate if this relationship has changed.        
  
 
-
 ## Mixed Trophic Impacts
+
+The Mixed Trophic Impacts analysis of Ulanowicz and Puccia (1990) is executed with the _enaMTI()_ function as follows.
+
+    > mti <- enaMTI(m, eigen.check=FALSE)  # apply mixed trophic analysis 
+    > attributes(mti)
+    $names
+    [1] "G"               "FP"              "Q"               "M"              
+    [5] "Relations.Table"
+
+Like with the Utility analysis, we can ascertain the net impacts from the M matrix.  Note that I have rounded the values to 3 decimal places for brevity.
+
+    > round(mti$M,3)
+                       Filter Feeders Microbiota Meiofauna Deposit Feeders Predators Deposited Detritus 
+    Filter Feeders             -0.025      0.170     0.431           0.26     10.796              0.516
+    Microbiota                 -0.002     -0.307    -0.182           0.205     0.050             -0.295
+    Meiofauna                   0.000     -0.474    -0.071           0.016     0.004             -0.002
+    Deposit Feeders            -0.007     -0.268    -0.007          -0.103     0.220              0.177
+    Predators                  -0.030      0.020    -0.004          -0.076    -0.042             -0.020
+    Deposited Detritus         -0.003      0.218     0.613           0.449     0.110             -0.251
+
+
+
+
