@@ -5,6 +5,7 @@
 * [[Entering your Data]]
 * [[Visualizing your Network]]
 * [[Structure Analysis: Simple]]
+* [[Utility and Mixed Trophic Analyses]]
 * [[Uncertainty Analysis: Simplest Example]]
 * [[Uncertainty Analysis: Symmetric Values]]
 
