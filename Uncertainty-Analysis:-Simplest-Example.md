@@ -44,6 +44,7 @@ Beyond visualizing the effects of the model flow parameter uncertainty on the EN
      hmg.95ci <- quantile(ns$HMG.O, probs = c(0.025, 0.975))
 
 We then construct a bar plot of the calculated values for the original model as
+
     opar <- par(las = 1)
     bp <- barplot(c(ns.original$ID.F, ns.original$HMG.O),
           ylim = c(0,3),
