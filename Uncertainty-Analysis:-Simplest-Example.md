@@ -54,6 +54,7 @@ We then construct a bar plot of the calculated values for the original model as
     abline(h = 1, col = "orange", lwd = 1.5) # threshold value
 
 Then we add the 95% CI error bars from Uncertainty Analysis
+
     arrows(bp, c(id.95ci[1], hmg.95ci[1]),
        bp, c(id.95ci[2], hmg.95ci[2]),
        code = 3, lwd = 1.5, angle = 90, length = 0.2, col = "black")
