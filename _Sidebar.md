@@ -2,7 +2,7 @@
 
 # Beginning Tutorials
 
-* [[Loading enaR from GitHub]]
+* [[Loading enaR into R from GitHub]]
 * [[Entering your Data]]
 * [[Visualizing your Network]]
 * [[Structure Analysis: Simple]]
