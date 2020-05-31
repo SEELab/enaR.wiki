@@ -4,4 +4,4 @@ You can install enaR directly into R from the GitHub repository using the follow
     library(devtools)
     install_github("SEELab/enaR")
 
-This will install the Master branch, which is the currently released version of the software.
+This uses the command *install_github()* from the *devtools* package to install the Master branch, which is the currently released version of the software.
