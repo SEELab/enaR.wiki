@@ -2,13 +2,9 @@
 
 ### Documentation to Get You Started
 
-* [Vignette](https://cran.r-project.org/web/packages/enaR/vignettes/enaR-vignette.pdf) (tutorial)
-
-* [Manual](https://cran.r-project.org/web/packages/enaR/enaR.pdf)
+* [Vignette](https://github.com/SEELab/enaR/blob/develop/vignettes/enaR-vignette.pdf) (tutorial)
 
 * [Scholarly Introduction](http://dx.doi.org/10.1111/2041-210X.12282) -- Borrett & Lau (2014) enaR: An r package for Ecosystem Network Analysis. Methods in Ecology and Evolution 5: 1206-1213.
-
-* [enaR on CRAN](https://cran.r-project.org/web/packages/enaR/index.html)
 
 * [Comprehensive R Archival Network](https://cran.r-project.org)
 
