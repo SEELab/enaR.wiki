@@ -10,7 +10,7 @@ The first step in this example is to set prepare the workspace and then load the
 
     # load data
     data(troModels)     # load the set of trophic models distributed with the enaR package
-    m = troModles[[6]]  # select the 6th model, which is the cone spring model (Kay et al. 1989; from Tilly)
+    m = troModels[[6]]  # select the 6th model, which is the cone spring model (Kay et al. 1989; from Tilly)
 
 We then need to provide the information that required for the uncertainty function, including the uncertainty data.  Notice in the example that the uncertainty data for the flows is built into a separate data frame in sparse matrix format for each of the model internal _flows_, and boundary _inputs_, _exports_, and _respirations_. 
 
